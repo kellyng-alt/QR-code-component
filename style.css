@@ -1,0 +1,47 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 16px;
+    align-items: center;
+    min-height: 100vh;
+    background-color: hsl(212, 45%, 89%);
+}
+
+.card {
+    width: 100%;
+    max-width: 320px;
+    padding: 16px;
+    background-color: hsl(0, 0%, 100%);
+    text-align: center;
+    border-radius: 10px;
+    font-family: 'Outfit', sans-serif;
+    box-shadow: 0 25px 25px 0 hsl(0 0% 0% / 4.77%);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    margin: 0 auto 24px;
+    border-radius: 10px;
+}
+
+.card h1 {
+    margin: 0 16px 16px;
+    font-size: 22px;
+    color: hsl(218, 44%, 22%);
+}
+
+.card p {
+    margin: 0 16px 24px;
+    font-size: 15px;
+    color: hsl(216, 15%, 48%);
+}
