@@ -1,2 +1,3 @@
 # QR-code-component
-Practicing create a QR code component from a given design file
+
+Following the figma design file, I created this QR code component using HTML and CSS. Pretty straightforward!
